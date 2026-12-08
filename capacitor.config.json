@@ -1,5 +1,5 @@
 {
   "appId": "com.eggtimer.app",
   "appName": "eggtimer",
-  "webDir": "dist"
+  "webDir": "build"
 }
